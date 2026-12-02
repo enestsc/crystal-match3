@@ -1,0 +1,1 @@
+PASS: Unity rendered runtime startup; three seeded legal moves through view selection; one move charged per swap; stable settled boards; pause freezes resolution. Final moves=19, collected=3, score=1740. ScreenCapture PNGs are actual Game view output. OS pointer/keyboard and audio listening are separate checks.
